@@ -1,16 +1,12 @@
-"""Lightweight search over the files in data/ (keyword match, no embedding model)."""
+"""In-memory keyword search: starts empty on every run, nothing is saved to disk."""
 import math
 import re
 from pathlib import Path
 from pypdf import PdfReader
 
 DATA = Path(__file__).parent / "data"
-DATA.mkdir(exist_ok=True)
-docs = {}  # chunk -> set of its words (dict keys avoid duplicate chunks)
-
-
-def words(text):
-    return set(re.findall(r"\w+", text.lower()))
+latest = []  # chunks of the file uploaded most recently in this run
+notes = []   # text typed into "teach" during this run
 
 
 def read_text(name, source):
@@ -29,33 +25,31 @@ def chunks(text, size=600):
                 yield piece
 
 
-def add(text):
-    parts = list(chunks(text))
-    for p in parts:
-        docs[p] = words(p)
-    return len(parts)
+def words(text):
+    return set(re.findall(r"\w+", text.lower()))
+
+
+def best(parts, query, k):
+    """A small file goes whole; otherwise the first chunk plus the closest matches."""
+    if len(parts) <= 12:
+        return parts
+    sets = [words(p) for p in parts]
+    # rare words count more than common ones
+    weight = {w: math.log(1 + len(parts) / (1 + sum(w in s for s in sets))) for w in words(query)}
+    order = sorted(range(len(parts)), key=lambda i: sum(weight[w] for w in weight if w in sets[i]),
+                   reverse=True)[:k]
+    return [parts[0]] + [parts[i] for i in order if i != 0]
 
 
 def search(query, k=4):
-    all_chunks = list(docs)
-    if len(all_chunks) <= 12:  # small collection: give the model everything
-        return all_chunks
-    q = words(query)
-    # rare words count more than common ones
-    weight = {w: math.log(1 + len(docs) / (1 + sum(w in d for d in docs.values()))) for w in q}
-    return sorted(all_chunks, key=lambda c: sum(weight[w] for w in q & docs[c]), reverse=True)[:k]
+    return best(latest, query, k) + best(notes, query, k)
 
 
-def remember(text):
-    count = add(text)
-    with open(DATA / "memory.txt", "a", encoding="utf-8") as f:
-        f.write(text + "\n\n")
-    return count
-
-
-for f in DATA.iterdir():
-    if f.suffix.lower() in (".txt", ".md", ".pdf") and f.name != "profile.txt":
-        try:
-            add(read_text(f.name, f))
-        except Exception as e:
-            print("Skipped", f.name, e)
+def remember(text, filename=None):
+    global latest
+    parts = list(chunks(text))
+    if filename:
+        latest = parts  # replaces the previous file
+    else:
+        notes.extend(parts)
+    return len(parts)
