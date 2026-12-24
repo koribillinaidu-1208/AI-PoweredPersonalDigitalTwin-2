@@ -1,0 +1,285 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1026;
+  --side: #11173a;
+  --card: #1a2150;
+  --line: #2c3570;
+  --text: #eef0ff;
+  --muted: #9ea6d6;
+  --violet: #7c6cff;
+  --cyan: #35d6ed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+body {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  background: radial-gradient(circle at 75% 0, #252a70, var(--bg) 55%);
+  color: var(--text);
+  font: 15px/1.5 "Segoe UI", system-ui, sans-serif;
+}
+
+/* Sidebar */
+aside {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background: var(--side);
+  border-right: 1px solid var(--line);
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+aside h2 {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.orbs {
+  width: 44px;
+  height: 30px;
+  flex-shrink: 0;
+  background: 
+    radial-gradient(circle at 15px 50%, var(--violet) 14px, transparent 15px),
+    radial-gradient(circle at 29px 50%, #35d6edb0 14px, transparent 15px);
+}
+
+.big {
+  width: 132px;
+  height: 90px;
+  filter: drop-shadow(0 0 28px #7c6cffaa);
+  background: 
+    radial-gradient(circle at 45px 50%, var(--violet) 42px, transparent 43px),
+    radial-gradient(circle at 87px 50%, #35d6edb0 42px, transparent 43px);
+}
+
+#modes {
+  display: grid;
+  gap: 10px;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  outline: 0;
+}
+
+#modes button, .upload {
+  display: grid;
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: transparent;
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+
+#modes button span, .upload span {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+#modes button:hover, .upload:hover {
+  border-color: var(--violet);
+}
+
+#modes button.active {
+  background: var(--card);
+  border-color: var(--cyan);
+  box-shadow: inset 4px 0 var(--cyan);
+}
+
+.upload {
+  margin-top: 6px;
+  border-style: dashed;
+  text-align: center;
+}
+
+#file {
+  display: none;
+}
+
+.stack {
+  margin-top: auto;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+/* Main Chat Area - Bottom & Full Fit */
+section {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  min-width: 0;
+  min-height: 0;
+  padding: 16px 20px 8px 20px; /* కింద గ్యాప్ తగ్గించడానికి bottom padding 8px చేశాము */
+}
+
+#chat {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-right: 6px;
+}
+
+.hero {
+  margin: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero h2 {
+  margin: 16px 0 4px;
+  font-size: 2rem;
+}
+
+.hero p {
+  margin: 0;
+  color: var(--muted);
+}
+
+#chat:has(.msg) .hero {
+  display: none;
+}
+
+.msg {
+  flex-shrink: 0;
+  max-width: 85%;
+  padding: 12px 16px;
+  border-radius: 16px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.bot {
+  align-self: flex-start;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-bottom-left-radius: 4px;
+}
+
+.me {
+  align-self: flex-end;
+  background: linear-gradient(135deg, #6253e8, #2f62c9);
+  border-bottom-right-radius: 4px;
+}
+
+.msg small {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.75rem;
+  color: var(--cyan);
+}
+
+/* Input Bar - Fits tightly at bottom */
+#ask {
+  flex-shrink: 0;
+  display: flex;
+  gap: 8px;
+  margin: 8px 0 0 0;
+  padding: 8px;
+  background: var(--side);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+#ask:focus-within {
+  border-color: var(--violet);
+  box-shadow: 0 0 20px #7c6cff44;
+}
+
+#question {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  background: transparent;
+}
+
+#ask button {
+  flex-shrink: 0;
+  padding: 10px 24px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--violet), var(--cyan));
+  color: #07102a;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+@media (max-width: 720px) {
+  html, body {
+    height: 100dvh; /* ఫోన్ బ్రౌజర్ బార్ & కీబోర్డ్ కి అడ్జస్ట్ అవ్వడానికి */
+  }
+  body {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  aside {
+    height: auto;
+    padding: 8px;
+    gap: 8px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  aside h2, .stack, .brand, #modes span, .upload span {
+    display: none;
+  }
+  #modes {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+  #modes button {
+    text-align: center;
+    padding: 8px 4px;
+  }
+  .upload {
+    margin-top: 0;
+    padding: 8px;
+  }
+  section {
+    height: 100%;
+    padding: 8px 8px 4px 8px;
+  }
+  .msg {
+    max-width: 90%;
+  }
+  #question {
+    font-size: 16px; 
+  }
+}

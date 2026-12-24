@@ -1,0 +1,5 @@
+flask
+pypdf
+chromadb
+requests
+python-dotenv

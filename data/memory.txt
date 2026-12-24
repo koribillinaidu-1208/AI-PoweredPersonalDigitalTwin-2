@@ -1,0 +1,1881 @@
+Mahalaxmi Naidu Koribilli
++91 8464071579 | mahalaxminaidukoribilli8@gmail.com
+LinkedIn | GitHub
+Professional Summary
+Aspiring Full Stack Developer pursuing B.Tech in Computer Science and Engineering (Data Science). Proficient in Python,
+React, HTML, CSS, JavaScript, SQL, and Flask. Skilled in developing web applications, building REST APIs, and managing
+databases. Interested in creating user-friendly and efficient web applications.
+Education
+Raghu Engineering College CGPA: 9.3
+B.Tech – Computer Science and Engineering (Data Science) 2027
+Sri Chaitanya Junior College CGPA: 9.6
+Intermediate – BIEAP 2023
+JPZP High School CGPA: 9.6
+Secondary School Certificate (SSC) 2021
+Internship Experience
+Thiranex – Data Science Intern (Remote) May 2026 – June 2026
+• Cleaned and visualized 50,000+ records using Pandas and Matplotlib, resolving 95% of missing values and creating 5+
+dashboards.
+• Developed Linear Regression, Decision Tree, and Random Forest models, achieving 89% accuracy and reducing prediction
+error by 18%.
+• Conducted EDA on Finance, Healthcare, and Retail datasets, identifying 10+ correlations and preparing analytical
+reports.
+Projects
+SmartHire – Full Stack Placement Management Platform
+React, Python Flask, Oracle, SQL, JavaScript
+• Developed a placement platform for students, recruiters, and administrators to manage profiles, job postings, applications,
+and interview statuses.
+• Built Flask REST APIs for authentication, student profiles, recruiter management, job postings, and application
+workflows.
+• Designed normalized Oracle tables with primary/foreign keys for application tracking, eligibility filtering, shortlisting,
+and placement analytics.
+• Implemented JavaScript validation, dynamic filtering, asynchronous API requests, and dashboard updates.
+CNN-Based Face Recognition and Attendance System
+Python, Flask, CNN, TensorFlow, OpenCV, HTML, CSS, JavaScript
+• Developed a CNN-based system to recognize registered individuals through real-time webcam images and automate
+attendance.
+• Built a Flask backend for image processing, CNN prediction, and attendance management using OpenCV and Tensor-
+Flow/Keras.
+• Created a frontend using HTML, CSS, and JavaScript to display recognition results and attendance information.
+AI Digital Twin – Online/Offline Hybrid Assistant
+Python, Flask, LLM Integration, RAG, ChromaDB, HTML, CSS, JavaScript
+• Built an AI digital twin that answers queries and mimics a user’s knowledge and style, running in online, offline, and
+hybrid modes.
+• Implemented a hybrid mode that uses cloud LLMs when connected and automatically falls back to a local model and
+local vector store when offline.
+• Used RAG with ChromaDB to retrieve personal data and context, with a Flask backend serving the web interface.
+Technical Skills
+Programming: Python, Java, SQL, JavaScript, HTML, CSS
+Frontend/Backend: React, Flask, REST APIs
+Machine Learning: Logistic Regression, Random Forest, Decision Trees, Scikit-learn, Statistical Analysis
+Deep Learning/NLP: TensorFlow, PyTorch, Neural Networks, Transformers, Tokenization, Embeddings
+AI/LLM: RAG, LLM Integration, Vector Databases, ChromaDB
+Libraries/Tools: Pandas, NumPy, Matplotlib, Oracle.
+Coding Platforms: LeetCode – 260+ problems solved; CodeChef – 360+ problems solved
+Certifications
+• Cloud Computing – NPTEL, IIT Madras (Gold, 90%) October 2026
+• Data Analysis Using Python – IBM Skills Network July 2025
+• Python for Data Science – Infosys Springboard July 2025
+• The Joy of Computing using Python – NPTEL, IIT Madras (Elite, 64%) Jan–Apr 2025
+
+Prepared from the uploaded resume; verify implementation-specific details. Page 1
+HCL GRADUATE TRAINEE
+Complete Resume-Based Interview
+Preparation Guide
+Introduction  Projects  Internship  C#  OOP  ASP.NET Core  EF Core  SQL  React  Coding
+Candidate Mahalaxmi Naidu Koribilli
+Degree B.Tech – CSE (Data Science), Raghu Engineering College
+Graduation batch 2027 (currently pursuing)
+CGPA 9.3
+Target role HCL Graduate Trainee
+Prepared from the uploaded one-page resume and the interview-round pattern shared in this
+conversation.
+Important: Resume facts are kept separate from suggested interview wording. Verify project implementation details and
+internship metrics before claiming them in an interview.
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 2
+How to use this guide
+Read the sample answers aloud and adapt them to your actual experience. For technical questions, understand the
+explanation and practise writing the code without looking. The coding examples are practice solutions, not claims that
+every example was used in your projects.
+Resume facts captured from your PDF
+Section Resume information
+Professional summary Aspiring Full Stack Developer; B.Tech CSE (Data Science); skills listed include Python, React,
+HTML, CSS, JavaScript, SQL and Java; interested in web applications, REST APIs and
+databases.
+Education Raghu Engineering College – B.Tech CSE (Data Science), CGPA 9.3, 2027; Sri Chaitanya
+Junior College – Intermediate, CGPA 9.6, 2023; JPZP High School – SSC, CGPA 9.6, 2021.
+Internship Thiranex – Data Science Intern (Remote), May 2026–June 2026.
+Internship metrics Resume states 50,000+ records; 95% of missing values resolved; 5+ dashboards; Linear
+Regression, Decision Tree and Random Forest; 89% accuracy; 18% reduction in prediction
+error; EDA across Finance, Healthcare and Retail; 10+ correlations identified.
+Project 1 SmartHire – Full Stack Placement Management Platform; React, Python Flask, Oracle, SQL,
+JavaScript.
+Project 2 CNN-Based Face Recognition and Attendance System; Python, Flask, CNN, TensorFlow,
+OpenCV, HTML, CSS, JavaScript.
+Skills Python, Java, SQL, JavaScript, HTML, CSS, React, Flask, REST APIs, ML algorithms,
+Scikit-learn, statistical analysis, TensorFlow, PyTorch, neural networks, Transformers,
+tokenization, embeddings, RAG, LLM integration, vector databases, ChromaDB, Pandas,
+NumPy, Matplotlib, Oracle.
+Certifications Cloud Computing – NPTEL, IIT Madras (Gold, 90%), October 2026; Data Analysis with Python –
+IBM Cognitive Class.
+Accuracy note: The resume does not specify the exact dataset/model that achieved 89% accuracy, the exact CNN layer
+configuration, or the exact Oracle table names. Do not invent these details. Prepare the real details from your project files.
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 3
+ROUND 1 – INTRODUCTION, PROJECTS & INTERNSHIP
+Q1. Tell me about yourself.
+Good morning. My name is Mahalaxmi Naidu Koribilli. I am currently pursuing B.Tech in Computer Science and
+Engineering with a specialization in Data Science at Raghu Engineering College, with a CGPA of 9.3. My technical
+skills include Python, Java, SQL, JavaScript, React and Flask. I completed a Data Science internship at Thiranex,
+where I worked on data cleaning, visualization, exploratory data analysis and machine learning models. I have
+developed two projects: SmartHire, a full-stack placement management platform, and a CNN-based face recognition
+and attendance system. I am interested in software development and want to contribute to real-world projects while
+continuously improving my technical skills.
+Q2. Explain your technical skills.
+My skills include programming with Python, Java and SQL; frontend development with HTML, CSS, JavaScript and
+React; backend development with Flask and REST APIs; database work with Oracle; and machine learning using
+Linear Regression, Decision Trees, Random Forest and Scikit-learn. I have also listed TensorFlow, PyTorch, neural
+networks, Transformers, tokenization, embeddings, RAG and ChromaDB in my resume.
+Q3. Why should we hire you?
+I have a strong academic record, practical project exposure and a willingness to learn. I have worked on frontend,
+backend, database and machine-learning tasks. As a fresher, I am ready to learn the tools and processes used by the
+team, take responsibility for assigned work and contribute consistently.
+Q4. Explain SmartHire.
+SmartHire is a full-stack placement management platform designed for students, recruiters and administrators.
+Students can manage profiles, view job postings and apply for eligible jobs. Recruiters can manage job postings and
+applications, while administrators oversee placement workflows. I used React, JavaScript and HTML/CSS for the
+frontend, Python Flask for REST APIs, and Oracle/SQL for data storage and application tracking.
+Q5. Why did you choose React?
+React supports reusable, component-based user interfaces. It helps organize an application into smaller components
+and update the interface when state changes. I used it for the frontend of SmartHire.
+Q6. Why did you use Flask?
+Flask is a lightweight Python web framework. It is suitable for building REST endpoints and connecting frontend
+requests to backend business logic and database operations.
+Q7. Why did you use Oracle?
+Oracle is a relational database. It supports structured tables, keys and relationships, which are useful for managing
+student profiles, recruiters, job postings and application records.
+Q8. What are REST APIs?
+REST APIs let applications communicate over HTTP. GET retrieves data, POST creates data, PUT updates or
+replaces a resource, and DELETE removes a resource. In SmartHire, the frontend communicates with Flask backend
+endpoints.
+Q9. What challenges did you face in SmartHire?
+A key design challenge in a placement platform is keeping relationships consistent across students, recruiters, job
+postings and applications. A relational schema with primary and foreign keys helps maintain those relationships.
+Explain the exact issue you personally faced and how you fixed it.
+Q10. Explain SmartHire architecture.
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 4
+The frontend is the presentation layer, Flask APIs and business logic form the application layer, and Oracle is the data
+layer. The browser sends an HTTP request to Flask. Flask validates and processes it, interacts with Oracle, and
+returns a response that React displays.
+Q11. Explain your CNN face recognition project.
+The project aims to automate attendance by recognizing registered people from webcam images. The resume lists
+Python, Flask, CNN, TensorFlow, OpenCV, HTML, CSS and JavaScript. The flow is image capture, image
+processing, CNN prediction, and attendance management through the Flask backend. The frontend displays
+recognition and attendance information.
+Q12. What is CNN?
+CNN stands for Convolutional Neural Network. It is a deep-learning architecture commonly used for image data.
+Convolutional layers learn visual patterns and features, and later layers use those features for classification.
+Q13. Why CNN instead of traditional ML?
+CNNs can learn image features directly from training images, whereas traditional machine-learning image workflows
+often depend on manually designed features. CNNs are therefore a common choice for image classification tasks
+such as face-class classification.
+Q14. Explain your CNN architecture.
+A typical CNN classification pipeline can include an input image, convolution and activation layers, pooling, flattening,
+dense layers and an output layer. Describe the exact number and order of layers from your implemented model; the
+resume does not state those details.
+Q15. What is OpenCV?
+OpenCV is an open-source computer-vision library. It provides tools for image and video capture and image
+processing. In a webcam-based attendance workflow, it can capture frames and prepare images for the recognition
+model.
+Q16. What is TensorFlow?
+TensorFlow is an open-source machine-learning framework. It supports building, training and running
+machine-learning and deep-learning models. The resume lists TensorFlow for the CNN project.
+Q17. Face detection vs face recognition?
+Face detection locates a face in an image. Face recognition identifies or classifies whose face it is. Detection answers
+'where is a face?'; recognition answers 'whose face is it?'
+Q18. What are applications of the face attendance project?
+Potential uses include attendance workflows in educational institutions and workplaces. Any real deployment should
+include consent, secure storage, access controls, testing for recognition errors and a manual fallback.
+Q19. Explain your internship.
+I completed a remote Data Science internship at Thiranex from May 2026 to June 2026. According to my resume, I
+cleaned and visualized more than 50,000 records, worked on missing-value handling and dashboards, performed
+EDA on Finance, Healthcare and Retail datasets, and developed Linear Regression, Decision Tree and Random
+Forest models.
+Q20. What were your responsibilities?
+My listed responsibilities included data cleaning, visualization, exploratory data analysis, building and evaluating
+machine-learning models, identifying correlations and preparing analytical reports. I should explain the exact tasks I
+personally completed.
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 5
+Q21. What did you learn?
+I gained practical exposure to working with datasets, handling missing values, visualizing patterns, exploring
+correlations and applying machine-learning algorithms. I also improved my analytical thinking and reporting skills.
+Q22. Explain the algorithms used.
+Linear Regression predicts a continuous numeric value. A Decision Tree makes predictions using a sequence of
+feature-based decisions and can be used for classification or regression. Random Forest combines multiple decision
+trees to produce a more robust prediction.
+Q23. What is EDA?
+Exploratory Data Analysis is the process of understanding data before modelling. It includes checking data types,
+missing values, duplicates, distributions, outliers and relationships between variables, often using summary statistics
+and visualizations.
+Q24. What is data cleaning?
+Data cleaning identifies and handles inaccurate, incomplete, duplicated or inconsistent records. Depending on the
+data, it can include imputing or removing missing values, removing duplicates, correcting types and standardizing
+formats.
+Q25. What is Pandas?
+Pandas is a Python library for data manipulation and analysis. Its main structures are Series and DataFrame. It
+supports filtering, grouping, joining, cleaning and summarizing tabular data.
+Q26. What is Matplotlib?
+Matplotlib is a Python plotting library. It can create line plots, bar charts, histograms, scatter plots and other
+visualizations.
+Q27. Classification vs regression?
+Classification predicts a category, such as spam or not spam. Regression predicts a numeric quantity, such as a price
+or temperature.
+Q28. How did you achieve 89% accuracy?
+My resume reports 89% accuracy and an 18% reduction in prediction error. I should identify the exact dataset, target
+variable, model, train/test split and metric calculation from my internship records before giving a detailed explanation. I
+should not attribute the figure to a particular model unless I can verify it.
+Q29. What is Random Forest?
+Random Forest is an ensemble method that trains multiple decision trees. For classification, trees vote; for regression,
+their outputs are commonly averaged. It can reduce variance compared with a single decision tree.
+Q30. Supervised vs unsupervised learning?
+Supervised learning trains on labelled examples containing inputs and known targets. Unsupervised learning works
+with data without target labels and looks for structure, such as clusters or lower-dimensional representations.
+Q31. Why did you choose CSE with Data Science?
+I am interested in software development and working with data. CSE provides programming and computing
+foundations, while Data Science adds experience with analysis, statistics and machine learning.
+Q32. How did you maintain your CGPA?
+I focus on understanding concepts, regular practice and planning study time. I try to connect theory with practical
+assignments and projects.
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 6
+Q33. What is your strength?
+One of my strengths is willingness to learn and apply concepts through practical work. I also try to be consistent and
+organized when solving problems.
+Q34. What is your weakness?
+I sometimes spend extra time refining work. I am improving by setting priorities, defining what 'done' means and
+managing time against deadlines.
+Q35. Where do you see yourself in five years?
+I would like to become a dependable software professional with strong fundamentals, experience delivering
+production-quality work and the ability to take ownership of modules. I also want to keep learning as technologies
+evolve.
+Q36. Why HCL?
+I am interested in starting my career in an organization where I can learn professional engineering practices, work with
+teams and contribute to customer-focused technology projects. I would bring my programming foundation, project
+exposure and willingness to learn.
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 7
+PROJECT & FRAMEWORK DIAGRAMS
+SmartHire – high-level architecture
+SmartHire request / response flow
+React frontend
+Student / recruiter / admin UI
+HTTP + REST API
+Browser sends request to backend
+Python Flask
+Validation, authentication and business logic
+Oracle database
+Profiles, recruiters, jobs and applications
+JSON response
+Frontend updates the relevant screen
+This is a high-level explanation based on the technologies and workflows named in the resume. Use your actual route names, schema
+and authentication design if asked for implementation detail.
+CNN face recognition and attendance – high-level flow
+Face attendance workflow
+Webcam image
+Capture a frame / face image
+OpenCV preprocessing
+Prepare image in the model's expected format
+CNN model
+Predict a registered identity / class
+Flask backend
+Apply recognition and attendance rules
+Attendance record + UI
+Store/display result; provide manual fallback
+Typical CNN classifier structure
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 8
+Illustrative CNN pipeline – confirm your actual model
+Input image
+Resize / normalize as implemented
+Convolution + activation
+Learn visual features
+Pooling
+Reduce spatial dimensions
+Flatten + dense
+Combine learned features
+Output layer
+Class probabilities / predicted class
+ASP.NET Core request pipeline
+Simplified HTTP request pipeline
+HTTP request
+Client sends request
+Middleware
+Exception handling, HTTPS, authentication, authorization
+Routing / endpoint
+Select matching controller or endpoint
+Application logic
+Validate and execute business operation
+HTTP response
+Return status code and response body
+MVC and OOP quick diagrams
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 9
+MVC responsibilities
+Model
+Data and business rules
+Controller
+Handles request and coordinates
+View
+Presents user interface
+Four OOP pillars
+Encapsulation
+Bundle data and methods; control access
+Inheritance
+Reuse and extend a base class
+Polymorphism
+One interface, multiple behaviours
+Abstraction
+Expose essentials; hide implementation
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 10
+ROUND 2 – JD-BASED TECHNICAL QUESTIONS
+Q37. What is C#?
+C# is a modern, strongly typed, object-oriented programming language from Microsoft. It is commonly used with .NET
+to build APIs, web applications, desktop software and enterprise systems.
+Q38. Difference between C and C#?
+C is primarily procedural and commonly used for systems programming. C# is a modern, object-oriented language
+with managed runtime services through .NET. Both are compiled languages, but their ecosystems and
+memory-management models differ.
+Q39. Value types vs reference types?
+Value-type variables hold their value directly; examples include int, bool, double and struct. Reference-type variables
+hold a reference to an object; examples include class instances, arrays and string. Assignment and copying behaviour
+differs, and exact storage details depend on runtime context.
+Q40. var, dynamic and object?
+var is compile-time type inference: the compiler determines a fixed type from the initializer. dynamic defers member
+binding and type checks to runtime. object is the common base type; a value stored as object may need casting or
+pattern matching to use its specific members.
+Q41. Boxing and unboxing?
+Boxing converts a value type to object or an implemented interface type. Unboxing explicitly extracts the value type
+from the boxed object. Example: int n=5; object o=n; int m=(int)o;
+Q42. const vs readonly?
+const is a compile-time constant and must be assigned where declared. readonly can be assigned at declaration or in
+an instance/static constructor, depending on the field, and cannot be reassigned afterward.
+Q43. Access modifiers?
+public is broadly accessible; private is accessible within the containing type; protected is accessible within the type
+and derived types; internal is accessible within the same assembly; protected internal combines same-assembly or
+derived-type access; private protected limits derived access to the same assembly.
+Q44. == vs Equals()?
+== is an equality operator whose behaviour can be overloaded; for reference types it may compare references unless
+overloaded. Equals() is a virtual/object equality method that types can override to define value equality. Strings
+implement value-based equality.
+Q45. Exception handling?
+C# uses try, catch and finally to handle exceptions and cleanup. A throw statement raises an exception. Catch specific
+exception types where possible and avoid silently swallowing errors.
+Q46. throw vs throw ex?
+Inside a catch block, throw; rethrows the current exception while preserving its original stack trace. throw ex; resets
+the stack trace starting at the rethrow location, making diagnosis harder.
+Q47. What is OOP?
+Object-oriented programming organizes software around objects that combine state and behaviour. Its common
+principles are encapsulation, inheritance, polymorphism and abstraction.
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 11
+Q48. Explain the four pillars.
+Encapsulation controls access to an object's state; inheritance derives a type from another type; polymorphism allows
+different implementations to be used through a common contract; abstraction exposes essential operations while
+hiding implementation details.
+Q49. What is inheritance?
+Inheritance lets a derived class reuse and extend members of a base class. C# classes support single class
+inheritance and can implement multiple interfaces.
+Q50. What is polymorphism?
+Polymorphism allows code to use a common base type or interface while the actual object provides the behaviour.
+Common examples are method overriding and interface implementations.
+Q51. Overloading vs overriding?
+Overloading uses the same method name with different parameter lists, generally resolved at compile time. Overriding
+replaces a virtual or abstract base member in a derived class and supports runtime dispatch.
+Q52. What is encapsulation?
+Encapsulation bundles data and operations and controls how callers access internal state, for example with private
+fields and public properties or methods.
+Q53. What is abstraction?
+Abstraction exposes the essential contract while hiding implementation details. In C#, interfaces and abstract classes
+are common tools for abstraction.
+Q54. Abstract class vs interface?
+An abstract class can have constructors, instance fields, implemented methods and abstract members; a class can
+inherit only one class. An interface defines a contract and can be implemented by multiple interfaces; modern C#
+interfaces can also contain default implementations and static members, but no ordinary instance fields.
+Q55. Can we instantiate an abstract class?
+No. An abstract class cannot be instantiated directly. A concrete derived class can be instantiated if it implements all
+required abstract members.
+Q56. What is a constructor?
+A constructor is a special member called when an instance is created. It initializes the object and has the same name
+as the class, with no return type.
+Q57. Constructor overloading?
+A class can define multiple constructors with different parameter lists, allowing objects to be initialized in different
+ways.
+Q58. virtual, override and new?
+virtual marks a base member as overridable; override provides a derived implementation with runtime dispatch; new
+hides an inherited member rather than overriding it.
+Q59. What is ASP.NET Core?
+ASP.NET Core is Microsoft's cross-platform, open-source framework for building web apps, REST APIs and services
+on .NET.
+Q60. ASP.NET MVC vs ASP.NET Core?
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 12
+ASP.NET MVC 5 is part of the older .NET Framework-based ASP.NET stack. ASP.NET Core is a redesigned,
+cross-platform framework with a unified hosting model, middleware pipeline and built-in dependency injection.
+ASP.NET Core can also use MVC patterns.
+Q61. What is middleware?
+Middleware is a component in the HTTP pipeline. It can inspect, modify, pass along or short-circuit a request and
+response. Examples include exception handling, authentication, authorization and routing.
+Q62. Explain request-response pipeline.
+A request enters the configured middleware pipeline. Middleware runs in registration order on the way in and in
+reverse order on the way out. Routing selects an endpoint, endpoint logic processes the request, and the response
+returns through the pipeline.
+Q63. What is dependency injection?
+Dependency Injection supplies a class's dependencies from outside rather than having the class construct them itself.
+It reduces tight coupling and makes testing easier.
+Q64. Singleton, Scoped and Transient?
+Singleton creates one service instance for the application service provider lifetime. Scoped creates one instance per
+scope, typically one HTTP request. Transient creates a new instance each time it is requested.
+Q65. What is MVC?
+Model-View-Controller separates concerns: Model represents data and domain rules, View renders the UI, and
+Controller handles requests and coordinates the response.
+Q66. What is Web API?
+A Web API exposes application functionality over HTTP so clients such as browsers, mobile apps or other services
+can communicate with it, commonly using JSON.
+Q67. GET, POST, PUT, DELETE?
+GET retrieves a representation; POST submits data, often creating a resource or triggering processing; PUT creates
+or replaces a resource at a known URI and is idempotent by design; DELETE requests removal of a resource and is
+idempotent by design.
+Q68. What is routing?
+Routing matches an incoming URL and HTTP method to an endpoint, controller action or handler.
+Q69. What is model validation?
+Model validation checks incoming data against rules such as Required, Range or custom validation before the
+application processes it. APIs should return useful validation errors.
+Q70. Authentication vs authorization?
+Authentication establishes who the user is. Authorization checks whether that identity has permission to perform an
+action or access a resource.
+Q71. What is EF Core?
+Entity Framework Core is a .NET object-relational mapper that lets developers work with database data through .NET
+entity classes and LINQ.
+Q72. What is ORM?
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 13
+Object-relational mapping maps object-oriented classes and properties to relational database tables and columns,
+and maps rows to objects.
+Q73. Code First vs Database First?
+Code First starts with entity classes and configuration and uses migrations to create/update schema. Database First
+starts with an existing database and scaffolds entity classes and context from it.
+Q74. What are migrations?
+Migrations are versioned schema changes generated from model changes. They allow a database schema to evolve
+in a controlled way.
+Q75. What is DbContext?
+DbContext represents a session with the database. It tracks entities, runs queries and saves changes.
+Q76. What is DbSet?
+DbSet<TEntity> represents the collection/query root for entities of a given type and is commonly mapped to a table or
+view.
+Q77. What is LINQ?
+Language Integrated Query lets developers query collections and supported data sources using C# query syntax or
+method syntax.
+Q78. FirstOrDefault vs SingleOrDefault?
+FirstOrDefault returns the first matching element or default when none exists. SingleOrDefault expects at most one
+matching element; it throws if more than one match exists.
+Q79. What is eager loading?
+Eager loading retrieves related data as part of the query, commonly using Include and ThenInclude in EF Core.
+Q80. Include vs ThenInclude?
+Include specifies a related navigation property to load. ThenInclude specifies a further related navigation property
+from the previously included entity.
+Q81. DBMS vs RDBMS?
+A DBMS manages data. An RDBMS stores data in relations/tables and supports relationships and constraints. Oracle
+and SQL Server are examples of relational database systems.
+Q82. Primary key vs foreign key?
+A primary key uniquely identifies each row in a table and cannot be NULL. A foreign key enforces a relationship by
+referencing a candidate key in another table; nullable foreign keys may be allowed.
+Q83. DELETE, TRUNCATE, DROP?
+DELETE removes rows and can use WHERE. TRUNCATE removes all rows from a table and does not accept
+WHERE; SQL Server has restrictions such as foreign-key references. DROP removes the table object itself.
+Q84. What are joins?
+Joins combine rows from tables based on a related column or join condition. Common types include INNER, LEFT,
+RIGHT, FULL OUTER and CROSS JOIN.
+Q85. INNER JOIN vs LEFT JOIN?
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 14
+INNER JOIN returns only matching rows. LEFT JOIN returns every left-table row and matching right-table values;
+unmatched right-side columns are NULL.
+Q86. What is normalization?
+Normalization structures relational tables to reduce unwanted redundancy and update anomalies. Common normal
+forms include 1NF, 2NF and 3NF.
+Q87. What is a stored procedure?
+A stored procedure is a named database program containing SQL statements and optional control logic and
+parameters, stored and executed by the database.
+Q88. What is a view?
+A view is a named query presented like a virtual table. A standard view generally stores the query definition rather
+than a separate copy of the result.
+Q89. What is an index?
+An index is a data structure that can speed up lookups and sorting. Indexes require storage and add maintenance
+cost to inserts, updates and deletes.
+Q90. Second-highest salary query?
+SELECT MAX(Salary) FROM Employees WHERE Salary < (SELECT MAX(Salary) FROM Employees); This returns
+the second-highest distinct salary. Use DENSE_RANK if you need ranked rows.
+Q91. WHERE vs HAVING?
+WHERE filters rows before grouping and aggregation. HAVING filters grouped results after GROUP BY and can use
+aggregate expressions.
+Q92. What is a subquery?
+A subquery is a query nested inside another SQL statement. It can provide a value, set of values or correlated result
+to the outer query.
+Q93. What is React?
+React is a JavaScript library for building user interfaces using components. It describes what the UI should look like
+for the current state.
+Q94. What is JSX?
+JSX is a syntax extension that lets developers write markup-like expressions in JavaScript. Tooling transforms JSX
+into JavaScript calls that create React elements.
+Q95. What is a component?
+A component is a reusable piece of UI. Components can receive props, maintain state and return React elements.
+Q96. What is useState?
+useState is a React Hook that adds state to a function component. It returns the current state value and a setter that
+schedules an update.
+Q97. What is useEffect?
+useEffect synchronizes a component with external systems, for example subscriptions, timers or network interactions.
+Its dependency array controls when the effect re-runs; cleanup handles teardown.
+Q98. Props vs state?
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 15
+Props are inputs passed into a component by its parent and are read-only to the receiving component. State is data
+managed by a component and updated through its setter.
+Q99. What is map()?
+Array.map transforms each element into a corresponding element in a new array. In React it is often used to render
+lists, with a stable key for each item.
+Q100. var, let, const?
+var is function-scoped and can be redeclared; let is block-scoped and can be reassigned but not redeclared in the
+same scope; const is block-scoped and cannot be reassigned. const does not make an object deeply immutable.
+Q101. What is DOM?
+The Document Object Model represents a web document as a tree of nodes that scripts can inspect and modify.
+React typically manages UI updates through its rendering model rather than direct manual DOM manipulation.
+Q102. What is event handling?
+Event handling is responding to user or browser events such as clicks, input and form submission. React uses event
+props such as onClick and onChange.
+Q103. What is Angular?
+Angular is a TypeScript-based web application framework maintained by Google. It provides a structured approach
+with components, dependency injection, routing and forms.
+Q104. React vs Angular?
+React is a UI library with a flexible ecosystem; Angular is a more comprehensive framework with many integrated
+conventions and tools. Both can build single-page applications.
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 16
+ROUND 3 – C# LOGIC CODING (15 PRACTICE PROBLEMS)
+The interview pattern shared indicates one C# logic problem and one frontend component, with about 25 minutes
+each. Practise explaining the approach, edge cases and time complexity while coding.
+Q105. Reverse a string
+Concept: Convert to a character array, reverse it and create a new string. For a no-built-in-method variant, loop from the last index to
+zero.
+using System;
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter a string: ");
+        string input = Console.ReadLine() ?? "";
+        char[] chars = input.ToCharArray();
+        Array.Reverse(chars);
+        Console.WriteLine(new string(chars));
+    }
+}
+Q106. Check prime number
+Concept: A prime number is greater than 1 and has no positive divisors other than 1 and itself. Checking up to the square root is
+sufficient.
+using System;
+class Program
+{
+    static void Main()
+    {
+        int n = int.Parse(Console.ReadLine()!);
+        bool isPrime = n > 1;
+        for (int i = 2; isPrime && i <= n / i; i++)
+        {
+            if (n % i == 0) isPrime = false;
+        }
+        Console.WriteLine(isPrime ? "Prime" : "Not Prime");
+    }
+}
+Q107. Palindrome number
+Concept: Extract the last digit using % 10 and remove it using / 10. Consider negative-number handling if the interviewer asks.
+using System;
+class Program
+{
+    static void Main()
+    {
+        int n = int.Parse(Console.ReadLine()!);
+        int original = n, reverse = 0;
+        while (n > 0)
+        {
+            int digit = n % 10;
+            reverse = reverse * 10 + digit;
+            n /= 10;
+        }
+        Console.WriteLine(original == reverse
+            ? "Palindrome" : "Not Palindrome");
+    }
+}
+Q108. Second-largest distinct array element
+Concept: One pass, O(n) time and O(1) extra space. This version handles negative values and duplicates.
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 17
+using System;
+class Program
+{
+    static void Main()
+    {
+        int[] a = { 10, 20, 50, 40, 30 };
+        int? largest = null, second = null;
+        foreach (int x in a)
+        {
+            if (largest == null || x > largest)
+            {
+                second = largest;
+                largest = x;
+            }
+            else if (x < largest &&
+                     (second == null || x > second))
+            {
+                second = x;
+            }
+        }
+        Console.WriteLine(second?.ToString()
+            ?? "No second-largest distinct value");
+    }
+}
+Q109. Count vowels and consonants
+Concept: Count only letters; ignore spaces, digits and punctuation.
+using System;
+class Program
+{
+    static void Main()
+    {
+        string s = (Console.ReadLine() ?? "").ToLower();
+        int vowels = 0, consonants = 0;
+        foreach (char ch in s)
+        {
+            if (char.IsLetter(ch))
+            {
+                if ("aeiou".Contains(ch)) vowels++;
+                else consonants++;
+            }
+        }
+        Console.WriteLine($"Vowels: {vowels}");
+        Console.WriteLine($"Consonants: {consonants}");
+    }
+}
+Q110. Find duplicate elements
+Concept: HashSet provides expected O(1) membership checks. Each duplicate is printed once.
+using System;
+using System.Collections.Generic;
+class Program
+{
+    static void Main()
+    {
+        int[] a = { 10, 20, 30, 20, 40, 10 };
+        var seen = new HashSet<int>();
+        var printed = new HashSet<int>();
+        foreach (int x in a)
+        {
+            if (!seen.Add(x) && printed.Add(x))
+                Console.WriteLine(x);
+        }
+    }
+}
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 18
+Q111. Armstrong number
+Concept: An Armstrong number equals the sum of each digit raised to the number of digits. Example: 153 = 1^3 + 5^3 + 3^3.
+using System;
+class Program
+{
+    static void Main()
+    {
+        int n = int.Parse(Console.ReadLine()!);
+        if (n < 0) { Console.WriteLine("Not Armstrong"); return; }
+        int temp = n, digits = n.ToString().Length, sum = 0;
+        do
+        {
+            int d = temp % 10;
+            sum += (int)Math.Pow(d, digits);
+            temp /= 10;
+        } while (temp > 0);
+        Console.WriteLine(sum == n ? "Armstrong" : "Not Armstrong");
+    }
+}
+Q112. Factorial using recursion
+Concept: Base case is 0! = 1 and 1! = 1. long overflows for sufficiently large n; discuss limits.
+using System;
+class Program
+{
+    static long Factorial(int n)
+    {
+        if (n < 0) throw new ArgumentException("n must be non-negative");
+        if (n <= 1) return 1;
+        return n * Factorial(n - 1);
+    }
+    static void Main()
+    {
+        int n = int.Parse(Console.ReadLine()!);
+        Console.WriteLine(Factorial(n));
+    }
+}
+Q113. Fibonacci series
+Concept: Each term is the sum of the previous two terms. This iterative version uses O(n) time and O(1) extra space.
+using System;
+class Program
+{
+    static void Main()
+    {
+        int n = int.Parse(Console.ReadLine()!);
+        long a = 0, b = 1;
+        for (int i = 0; i < n; i++)
+        {
+            Console.Write(a + " ");
+            long next = a + b;
+            a = b;
+            b = next;
+        }
+    }
+}
+Q114. Remove duplicate characters
+Concept: HashSet tracks characters already seen; StringBuilder avoids repeated string concatenation.
+using System;
+using System.Collections.Generic;
+using System.Text;
+class Program
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 19
+{
+    static void Main()
+    {
+        string s = Console.ReadLine() ?? "";
+        var seen = new HashSet<char>();
+        var result = new StringBuilder();
+        foreach (char ch in s)
+            if (seen.Add(ch)) result.Append(ch);
+        Console.WriteLine(result.ToString());
+    }
+}
+Q115. Character frequency
+Concept: Use a dictionary mapping each character to its count.
+using System;
+using System.Collections.Generic;
+class Program
+{
+    static void Main()
+    {
+        string s = Console.ReadLine() ?? "";
+        var freq = new Dictionary<char, int>();
+        foreach (char ch in s)
+        {
+            if (freq.ContainsKey(ch)) freq[ch]++;
+            else freq[ch] = 1;
+        }
+        foreach (var item in freq)
+            Console.WriteLine($"{item.Key} = {item.Value}");
+    }
+}
+Q116. Bubble sort
+Concept: Repeatedly swap adjacent out-of-order values. Average/worst-case O(n^2); best case O(n) with early exit.
+using System;
+class Program
+{
+    static void Main()
+    {
+        int[] a = { 5, 2, 8, 1, 3 };
+        for (int i = 0; i < a.Length - 1; i++)
+        {
+            bool swapped = false;
+            for (int j = 0; j < a.Length - 1 - i; j++)
+            {
+                if (a[j] > a[j + 1])
+                {
+                    int temp = a[j];
+                    a[j] = a[j + 1];
+                    a[j + 1] = temp;
+                    swapped = true;
+                }
+            }
+            if (!swapped) break;
+        }
+        Console.WriteLine(string.Join(" ", a));
+    }
+}
+Q117. Find missing number from 1..n
+Concept: Assumes exactly one missing number, no duplicates, and all other values in 1..n. Use long to reduce overflow risk.
+using System;
+class Program
+{
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 20
+    static void Main()
+    {
+        int[] a = { 1, 2, 4, 5 };
+        int n = 5;
+        long expected = (long)n * (n + 1) / 2;
+        long actual = 0;
+        foreach (int x in a) actual += x;
+        Console.WriteLine("Missing: " + (expected - actual));
+    }
+}
+Q118. First non-repeating character
+Concept: Count characters first, then scan the original string to preserve first-occurrence order.
+using System;
+using System.Collections.Generic;
+class Program
+{
+    static void Main()
+    {
+        string s = Console.ReadLine() ?? "";
+        var freq = new Dictionary<char, int>();
+        foreach (char ch in s)
+        {
+            if (!freq.ContainsKey(ch)) freq[ch] = 0;
+            freq[ch]++;
+        }
+        foreach (char ch in s)
+        {
+            if (freq[ch] == 1)
+            {
+                Console.WriteLine(ch);
+                return;
+            }
+        }
+        Console.WriteLine("No unique character");
+    }
+}
+Q119. Anagram check
+Concept: Anagrams have the same character counts. Clarify whether spaces, punctuation and case should be ignored.
+using System;
+class Program
+{
+    static void Main()
+    {
+        string a = "listen";
+        string b = "silent";
+        char[] x = a.ToLower().ToCharArray();
+        char[] y = b.ToLower().ToCharArray();
+        Array.Sort(x);
+        Array.Sort(y);
+        Console.WriteLine(new string(x) == new string(y)
+            ? "Anagram" : "Not Anagram");
+    }
+}
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 21
+FRONTEND CODING – REACT PRACTICE
+Practise explaining component state, event handlers, controlled inputs, list rendering and immutable state updates.
+These are practice examples; the interview may ask a smaller component rather than a complete application.
+Q120. Counter app
+Concept: useState stores the count. Functional updates use the latest previous state.
+import React, { useState } from "react";
+export default function App() {
+  const [count, setCount] = useState(0);
+  return (
+    <div>
+      <h1>Count: {count}</h1>
+      <button onClick={() => setCount(c => c + 1)}>+</button>
+      <button onClick={() => setCount(c => c - 1)}>-</button>
+      <button onClick={() => setCount(0)}>Reset</button>
+    </div>
+  );
+}
+Q121. Login form with basic validation
+Concept: This is only client-side validation. Real authentication must be verified securely by a backend.
+import React, { useState } from "react";
+export default function App() {
+  const [username, setUsername] = useState("");
+  const [password, setPassword] = useState("");
+  const [message, setMessage] = useState("");
+  function handleSubmit(e) {
+    e.preventDefault();
+    if (!username.trim() || !password) {
+      setMessage("Please fill in both fields");
+      return;
+    }
+    setMessage("Form validation passed");
+  }
+  return (
+    <form onSubmit={handleSubmit}>
+      <input value={username}
+        onChange={e => setUsername(e.target.value)}
+        placeholder="Username" />
+      <input type="password" value={password}
+        onChange={e => setPassword(e.target.value)}
+        placeholder="Password" />
+      <button type="submit">Login</button>
+      <p>{message}</p>
+    </form>
+  );
+}
+Q122. Todo app
+Concept: Use map to render, filter to delete and map with object spread to toggle completion.
+import React, { useState } from "react";
+export default function App() {
+  const [task, setTask] = useState("");
+  const [tasks, setTasks] = useState([]);
+  function addTask() {
+    if (!task.trim()) return;
+    setTasks(old => [...old, {
+      id: Date.now(), text: task.trim(), done: false
+    }]);
+    setTask("");
+  }
+  function toggleTask(id) {
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 22
+    setTasks(old => old.map(t =>
+      t.id === id ? { ...t, done: !t.done } : t
+    ));
+  }
+  function deleteTask(id) {
+    setTasks(old => old.filter(t => t.id !== id));
+  }
+  return (
+    <div>
+      <input value={task}
+        onChange={e => setTask(e.target.value)} />
+      <button onClick={addTask}>Add</button>
+      {tasks.map(t => (
+        <div key={t.id}>
+          <span onClick={() => toggleTask(t.id)}
+            style={{ textDecoration: t.done ? "line-through" : "none" }}>
+            {t.text}
+          </span>
+          <button onClick={() => deleteTask(t.id)}>Delete</button>
+        </div>
+      ))}
+    </div>
+  );
+}
+Q123. Student list and delete
+Concept: Use a stable unique key for each rendered item. Avoid array index as key when list items can change order.
+import React, { useState } from "react";
+export default function App() {
+  const [students, setStudents] = useState([
+    { id: 1, name: "Naidu", marks: 90 },
+    { id: 2, name: "Rahul", marks: 85 }
+  ]);
+  function deleteStudent(id) {
+    setStudents(old => old.filter(s => s.id !== id));
+  }
+  return (
+    <div>
+      <h2>Students</h2>
+      {students.map(student => (
+        <div key={student.id}>
+          {student.name} - {student.marks}
+          <button onClick={() => deleteStudent(student.id)}>
+            Delete
+          </button>
+        </div>
+      ))}
+    </div>
+  );
+}
+Q124. Search and filter
+Concept: filter creates a new array containing only matching names. Search is case-insensitive.
+import React, { useState } from "react";
+export default function App() {
+  const [search, setSearch] = useState("");
+  const names = ["Naidu", "Rahul", "Ravi", "Priya", "Kiran"];
+  const filtered = names.filter(name =>
+    name.toLowerCase().includes(search.toLowerCase())
+  );
+  return (
+    <div>
+      <input value={search}
+        onChange={e => setSearch(e.target.value)}
+        placeholder="Search name" />
+      {filtered.map(name => <p key={name}>{name}</p>)}
+    </div>
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 23
+  );
+}
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 24
+LAST-MINUTE REVISION SHEET
+Q125. C# runtime
+C# source is compiled to Intermediate Language (IL); the .NET runtime executes it, using JIT compilation in typical
+execution.
+Q126. CLR
+Common Language Runtime: runtime environment that provides services such as memory management, exception
+handling and execution.
+Q127. Garbage Collection
+Automatically reclaims memory occupied by managed objects that are no longer reachable.
+Q128. Interface
+Defines a contract that implementing types agree to provide; a class or struct can implement multiple interfaces.
+Q129. API status codes
+200 OK, 201 Created, 204 No Content, 400 Bad Request, 401 Unauthorized (not authenticated), 403 Forbidden (not
+permitted), 404 Not Found, 500 Internal Server Error.
+Q130. SQL aggregate functions
+COUNT, SUM, AVG, MIN and MAX.
+Q131. SQL constraints
+NOT NULL, UNIQUE, PRIMARY KEY, FOREIGN KEY, CHECK and DEFAULT.
+Q132. React keys
+Keys help React identify list items between renders. Prefer stable unique IDs.
+Q133. React controlled input
+An input whose value is driven by React state and updated using an onChange handler.
+Q134. JavaScript promises
+A Promise represents the eventual completion or failure of an asynchronous operation; it can be handled with
+then/catch or async/await.
+Q135. HTTP vs HTTPS
+HTTPS is HTTP protected by TLS, providing encryption and server authentication.
+Q136. Git basics
+git status checks changes; git add stages; git commit records; git push uploads commits; git pull fetches and
+integrates remote changes.
+Questions you must verify from your own project files
+ SmartHire: exact Oracle table names, primary/foreign key relationships, API route names, authentication method,
+and which features are fully implemented.
+ Face attendance: exact CNN layer sequence, input image dimensions, preprocessing/normalization, number of
+registered classes, training/validation split, model evaluation results, and how attendance duplicates are prevented.
+
+HCL Graduate Trainee | Resume-Based Interview Guide
+Prepared from the uploaded resume; verify implementation-specific details. Page 25
+ Thiranex internship: which dataset and algorithm produced the reported 89% accuracy; what metric was used; how
+the 18% error reduction was calculated; what '95% of missing values resolved' means in the actual work.
+ Certifications: have the NPTEL certificate and IBM Cognitive Class completion proof available if asked.
+Sample closing statement
+Thank you for the opportunity. I enjoyed discussing my projects and technical skills. I am interested in this role and
+would be happy to learn the technologies and practices required by the team.
+Preparation strategy
+ Speak the self-introduction in 60–90 seconds.
+ Explain each project in 90–120 seconds, then practise follow-up questions.
+ Practise C# logic problems by typing the code from a blank editor and testing edge cases.
+ Practise React tasks by building the component without copying.
+ For every technology on your resume, prepare one definition, one use case and one example from your own work.
+
+Mahalaxmi Naidu Koribilli
++91 8464071579 | mahalaxminaidukoribilli8@gmail.com
+LinkedIn | GitHub
+Professional Summary
+Aspiring Full Stack Developer pursuing B.Tech in Computer Science and Engineering (Data Science). Proficient in Python,
+React, HTML, CSS, JavaScript, SQL, and Flask. Skilled in developing web applications, building REST APIs, and managing
+databases. Interested in creating user-friendly and efficient web applications.
+Education
+Raghu Engineering College CGPA: 9.3
+B.Tech – Computer Science and Engineering (Data Science) 2027
+Sri Chaitanya Junior College CGPA: 9.6
+Intermediate – BIEAP 2023
+JPZP High School CGPA: 9.6
+Secondary School Certificate (SSC) 2021
+Internship Experience
+Thiranex – Data Science Intern (Remote) May 2026 – June 2026
+• Cleaned and visualized 50,000+ records using Pandas and Matplotlib, resolving 95% of missing values and creating 5+
+dashboards.
+• Developed Linear Regression, Decision Tree, and Random Forest models, achieving 89% accuracy and reducing prediction
+error by 18%.
+• Conducted EDA on Finance, Healthcare, and Retail datasets, identifying 10+ correlations and preparing analytical
+reports.
+Projects
+SmartHire – Full Stack Placement Management Platform
+React, Python Flask, Oracle, SQL, JavaScript
+• Developed a placement platform for students, recruiters, and administrators to manage profiles, job postings, applications,
+and interview statuses.
+• Built Flask REST APIs for authentication, student profiles, recruiter management, job postings, and application
+workflows.
+• Designed normalized Oracle tables with primary/foreign keys for application tracking, eligibility filtering, shortlisting,
+and placement analytics.
+• Implemented JavaScript validation, dynamic filtering, asynchronous API requests, and dashboard updates.
+CNN-Based Face Recognition and Attendance System
+Python, Flask, CNN, TensorFlow, OpenCV, HTML, CSS, JavaScript
+• Developed a CNN-based system to recognize registered individuals through real-time webcam images and automate
+attendance.
+• Built a Flask backend for image processing, CNN prediction, and attendance management using OpenCV and Tensor-
+Flow/Keras.
+• Created a frontend using HTML, CSS, and JavaScript to display recognition results and attendance information.
+AI Digital Twin – Online/Offline Hybrid Assistant
+Python, Flask, LLM Integration, RAG, ChromaDB, HTML, CSS, JavaScript
+• Built an AI digital twin that answers queries and mimics a user’s knowledge and style, running in online, offline, and
+hybrid modes.
+• Implemented a hybrid mode that uses cloud LLMs when connected and automatically falls back to a local model and
+local vector store when offline.
+• Used RAG with ChromaDB to retrieve personal data and context, with a Flask backend serving the web interface.
+Technical Skills
+Programming: Python, Java, SQL, JavaScript, HTML, CSS
+Frontend/Backend: React, Flask, REST APIs
+Machine Learning: Logistic Regression, Random Forest, Decision Trees, Scikit-learn, Statistical Analysis
+Deep Learning/NLP: TensorFlow, PyTorch, Neural Networks, Transformers, Tokenization, Embeddings
+AI/LLM: RAG, LLM Integration, Vector Databases, ChromaDB
+Libraries/Tools: Pandas, NumPy, Matplotlib, Oracle.
+Coding Platforms: LeetCode – 260+ problems solved; CodeChef – 360+ problems solved
+Certifications
+• Cloud Computing – NPTEL, IIT Madras (Gold, 90%) October 2026
+• Data Analysis Using Python – IBM Skills Network July 2025
+• Python for Data Science – Infosys Springboard July 2025
+• The Joy of Computing using Python – NPTEL, IIT Madras (Elite, 64%) Jan–Apr 2025
+
+Application Reference Slip
+Application No   :  5172707026   Name   :  KORIBILLI NOOKESH
+Application
+Date   :  17-11-2026   Date of Birth   :  07-04-2005
+Blood Group   :  Unknown   Father Name   :  KORIBILLI GOWRI NOOKARAJU
+Applicant
+Gender   :  Male
+Services Requested Documentary Proof Required
+1. Issue of New LL Application ( MCWG ) • Age Proof • Address Proof (Present)
+ An SMS has been sent to your registered mobile Number : ******3522 .
+ Note 1: Applicant should take print out of the Application Form (pre ﬁlled) and duly
+signed with all required Documents to the concerned RTO / RLA oﬃce.
+          2:  The online facility of application submission, upload documents, payment of
+fees, slot booking etc., does not complete the process of issue of Driving Licence or any
+other Service requested. The applicant has to compulsorily visit the concerned Regional
+Transport Oﬃce to ﬁnish the process of issue of Driving Licence and/or any other
+associated services.
+          3:  Applicants are requested to note that after completion of all stages mentioned
+under `Applicant Stages’, the applicant has to visit the concerned Regional Transport
+Oﬃce on the scheduled date of appointment, along with the necessary documents to
+complete the remaining process (or) In cases where online slot booking facility is not
+available for any particular RTO, the applicant has to go to the concerned Regional
+Transport Oﬃce at the earliest along with the necessary documents, to complete the
+remaining process.
+For any reference visit: https://sarathi.parivahan.gov.in/sarathiservice
+Applicant Address :
+4-44A
+Vijayaramarajupeta
+Butchayyapeta,Anakapalli,AP
+Pincode : 531026
+          
+RTO Location :
+RTA ANAKAPALLI
+KONDAKOPPAKA VILLAGE
+BATLAPUDI POST
+ANAKAPALLI
+PinCode:  531001
+Phone:  040-8924-222496
+Application Form (pre ﬁlled)
+Print Acknowledgement
+
+Application Reference Slip
+Application No   :  5172707026   Name   :  KORIBILLI NOOKESH
+Application
+Date   :  17-11-2026   Date of Birth   :  07-04-2005
+Blood Group   :  Unknown   Father Name   :  KORIBILLI GOWRI NOOKARAJU
+Applicant
+Gender   :  Male
+Services Requested Documentary Proof Required
+1. Issue of New LL Application ( MCWG ) • Age Proof • Address Proof (Present)
+ An SMS has been sent to your registered mobile Number : ******3522 .
+ Note 1: Applicant should take print out of the Application Form (pre ﬁlled) and duly
+signed with all required Documents to the concerned RTO / RLA oﬃce.
+          2:  The online facility of application submission, upload documents, payment of
+fees, slot booking etc., does not complete the process of issue of Driving Licence or any
+other Service requested. The applicant has to compulsorily visit the concerned Regional
+Transport Oﬃce to ﬁnish the process of issue of Driving Licence and/or any other
+associated services.
+          3:  Applicants are requested to note that after completion of all stages mentioned
+under `Applicant Stages’, the applicant has to visit the concerned Regional Transport
+Oﬃce on the scheduled date of appointment, along with the necessary documents to
+complete the remaining process (or) In cases where online slot booking facility is not
+available for any particular RTO, the applicant has to go to the concerned Regional
+Transport Oﬃce at the earliest along with the necessary documents, to complete the
+remaining process.
+For any reference visit: https://sarathi.parivahan.gov.in/sarathiservice
+Applicant Address :
+4-44A
+Vijayaramarajupeta
+Butchayyapeta,Anakapalli,AP
+Pincode : 531026
+          
+RTO Location :
+RTA ANAKAPALLI
+KONDAKOPPAKA VILLAGE
+BATLAPUDI POST
+ANAKAPALLI
+PinCode:  531001
+Phone:  040-8924-222496
+Application Form (pre ﬁlled)
+Print Acknowledgement
+
+Application Reference Slip
+Application No   :  5172707026   Name   :  KORIBILLI NOOKESH
+Application
+Date   :  17-11-2026   Date of Birth   :  07-04-2005
+Blood Group   :  Unknown   Father Name   :  KORIBILLI GOWRI NOOKARAJU
+Applicant
+Gender   :  Male
+Services Requested Documentary Proof Required
+1. Issue of New LL Application ( MCWG ) • Age Proof • Address Proof (Present)
+ An SMS has been sent to your registered mobile Number : ******3522 .
+ Note 1: Applicant should take print out of the Application Form (pre ﬁlled) and duly
+signed with all required Documents to the concerned RTO / RLA oﬃce.
+          2:  The online facility of application submission, upload documents, payment of
+fees, slot booking etc., does not complete the process of issue of Driving Licence or any
+other Service requested. The applicant has to compulsorily visit the concerned Regional
+Transport Oﬃce to ﬁnish the process of issue of Driving Licence and/or any other
+associated services.
+          3:  Applicants are requested to note that after completion of all stages mentioned
+under `Applicant Stages’, the applicant has to visit the concerned Regional Transport
+Oﬃce on the scheduled date of appointment, along with the necessary documents to
+complete the remaining process (or) In cases where online slot booking facility is not
+available for any particular RTO, the applicant has to go to the concerned Regional
+Transport Oﬃce at the earliest along with the necessary documents, to complete the
+remaining process.
+For any reference visit: https://sarathi.parivahan.gov.in/sarathiservice
+Applicant Address :
+4-44A
+Vijayaramarajupeta
+Butchayyapeta,Anakapalli,AP
+Pincode : 531026
+          
+RTO Location :
+RTA ANAKAPALLI
+KONDAKOPPAKA VILLAGE
+BATLAPUDI POST
+ANAKAPALLI
+PinCode:  531001
+Phone:  040-8924-222496
+Application Form (pre ﬁlled)
+Print Acknowledgement
+
+Explainable AI in Credit Card Fraud Detection: 
+SHAP and LIME for Machine Learning Models
+Chirumamilla Satya Keerthana
+Electrical Engineering
+IIT Kanpur
+Kanpur, India
+csatyak21@iitk.ac.in
+Siri Chandana Nalluri
+Electrical Engineering
+IIT Kanpur
+Kanpur, India
+siricn23@iitk.ac.in
+Simrah Muskaan
+Electrical Engineering
+IIT Kanpur
+Kanpur, India
+simrahm23@iitk.ac.in
+Poorvie Sadagopan
+Computer Science and Engineering
+IIT Kanpur
+Kanpur, India
+poorvies23@iitk.ac.in
+Abstract—With the rapid growth of e-commerce and online
+banking, credit card scams have become a significant challenge.
+Traditional approaches to detecting scams have been outper-
+formed by machine learning techniques. However, the under-
+standing behind the classification of transactions as fraud or
+legitimate is limited. To address this issue, we have implemented
+two explainable AI (XAI) methods - Local interpretable model-
+agnostic explanations (LIME) and Shapley additive explanations
+(SHAP) across eight machine learning models, which include
+logistic regression, decision tree, random forest, support vector
+machine, extreme gradient boost, naive bayes classifier, k-nearest
+neighbors, and a basic neural network. The results show how
+individual features of the data set contribute to the decision of a
+specific prediction. The detailed code for the project is provided
+here.
+Index Terms—Credit card fraud detection, Machine learning
+models, Explainable AI, LIME, SHAP
+I. INTRODUCTION
+The introduction sections briefly discusses the initial credit
+card scam detection methods and the need for explainable
+AI methods. Then, following that the relevant literature and
+outline of the paper have been discussed.
+A. Credit card fraud detection and XAI methods
+Credit card fraud [1] refers to the unauthorized use of
+a credit card or its details without the owner’s consent.
+Fraud detection systems are designed to detect and prevent
+such losses from happening to the owner. These are widely
+used in the banking sector, e-commerce, and financial service
+sectors. Traditionally, credit card fraud was detected with the
+help of some predefined set of rules [2] - such as ”if-then”
+logic, i.e. if the given transaction meets certain criteria, it
+would be classified as fraud. These criteria could be based
+on the amount, location and frequency of transactions. These
+traditional rules cannot adapt easily to the changing fraud
+patterns and the rigidity makes them ineffective in detecting
+the complex fraud schemes. With the traditional approaches,
+there is also a need for manual updation on the rules and
+criteria [3].
+Machine learning (ML) models solve this problem very
+easily [3] - they can analyze large number of transactions
+and find the patterns to detect fraud or non-fraud. Various
+machine learning models such as decision trees, K-nearest
+neighbors and logistic regression have shown to have good
+rate of prediction. However, most of the machine learning
+models are not interpretable [4]. Models like linear-regression
+may be highly interpretable but, other models such as neural
+networks are not easily interpretable. So, knowing the reason
+for an instance to get classified as fraud or non-fraud is a
+complex task for the human. There is a need for explainability
+to understand what caused a certain decision in classification
+and helps us provide reason and correct any misclassification
+if required. To address the interpretability, Explainable AI
+(XAI) [5] methods have emerged for ML models, making
+them more transparent. The ”black-box” machine learning
+models, can be interpretable with XAI. In this paper, we have
+utilized two prominent XAI methods - Local Interpretable
+Model-Agnostic Explanations (LIME) and Shapely Additive
+Explanations (SHAP). These are model agnostic models [5],
+which work with any type of models.
+B. Related Work
+Though there has been vast literature on the fraud detection
+system, there are very few papers with XAI in credit card scam
+with machine learning models [6]–[9]. [6] applies LIME and
+SHAP to a neural network and logistic regression. [7] has
+provided only the metrics but not applied any XAI technique.
+[8] implements SHAP for 5 ML models. [9] has applied
+SHAP on 4 ML models. Previous works have compared fewer
+number of ML models and have applied only one of the XAI
+methods. But there is a need comparison of more number
+of machine learning models on a similar environment and
+applying more XAI to understand their performance on a
+similar environment. Hence, we propose the following novel
+ideas in our paper:
+1) The paper extends the comparison of different explain-
+able AI to eight machine learning models - logistic
+regression, decision tree, random forest, support vector
+machine, extreme gradient boost, naive Bayes classifier,
+K-nearest neighbors and a basic neural network.
+2) The eight machine learning models have also been
+compared on the basis of metrics like test accuracy,
+precision, recall and F1-score.
+3) We build a customized Explainable AI system and
+increase the accuracy with pre-processing techniques.
+979-8-3315-1189-0/25/$31.00 ©2025 IEEE
+387
+2025 10th International Conference on Signal Processing and Communication (ICSC) | 979-8-3315-1189-0/25/$31.00 ©2025 IEEE | DOI: 10.1109/ICSC64553.2025.10968935
+Authorized licensed use limited to: Carnegie Mellon University Libraries. Downloaded on August 17,2025 at 20:30:53 UTC from IEEE Xplore.  Restrictions apply. 
+
+The models are explained globally and locally using the
+XAI methods.
+4) To compare the effect on each machine learning model,
+we have also provided density analysis and box plots for
+visualizing the XAI metrics.
+The paper has been structured as follows:
+• Section II: Methodology,
+• Section III: Experimental Results,
+• Section IV: Limitations and Future work,
+• Section V: Conclusion
+II. METHODOLOGY
+In this section, a brief discussion on dataset has been
+provided. Following that, pre-processing techniques, the avail-
+ability of code and the description of machine learning models
+used has been provided.
+A. Dataset Description
+For our research work, we have used the credit card fraud
+dataset from Kaggle [10]. This dataset has simulated data to
+represent real transaction data and prevent breach of privacy
+for users. The dataset contains 284,807 transactions, of which
+284,315 are non-fraud and 492 as fraud. All the entries in
+the dataset are numerical with 31 columns, each column
+containing information related to the transaction. The last
+column labeled as ”Class” indicates whether the transaction
+was fraud (by numeric 1) or non-fraud (by numeric 0). We
+have divided the dataset containing into two parts - namely X
+(features) and y (labels) for training the models.
+B. Data pre-processing
+The dataset is highly imbalanced with a large difference in
+the number of two classifications. To handle the imbalanced
+nature, we have used two techniques - Undersampling and
+Oversampling. Although under sampling may cause loss of
+information [11], it is useful for models like SVM with non-
+linear kernels - which cannot handle large datasets effec-
+tively. For SVM, we have used random under-sampling. For
+other models, we have utilized oversampling by applied the
+Synthetic Minority Oversampling Technique (SMOTE) [12].
+After tackling the imbalanced nature of the dataset, we have
+standardized the data making the feature set have a mean of
+zero and standard deviation of 1. Next, the dataset was split
+in 70:30 ratio for testing and training. For models such as
+XGBoost, Decision Tree and Random Forest we have also
+performed hyper parameter tuning.
+C. Code
+The reproducibility of the problem statement, the code has
+been given with detailed explanation along with dependencies
+and requirements at our GitHub file.
+D. ML Model Description
+In the comparison, we have used eight machine learning
+models and a brief discussion and underlying principles have
+been discussed in this subsection.
+1) Logistic Regression: Logistic regression [13] is super-
+vised ML algorithm for binary classification tasks. It predicts
+one of two possible outcomes. It is a linear-model and makes
+prediction based on weight combination of input features.
+P (y = 1 | x) = σ(wTx + b) (1)
+ˆy =
+{
+1 if P (y = 1 | x) ≥ µ
+0 if P (y = 1 | x) < µ
+where:
+• x is the input feature vector, x = (x1, x2, . . . , xn).
+• w is the weight vector, w = (w1, w2, . . . , wn).
+• b is the bias term.
+• µ is the threshold value, typically equal to 0.5
+2) Decision Tree: Decision tree [14] is a supervised algo-
+rithm for classification and regression. It makes a prediction by
+splitting the data on features by creating a tree structure where
+the root node represents the dataset, internal nodes represent
+the conditions for splitting the data by feature values and
+leaves represent the final prediction. The gain and entropy of
+a Decision tree are defined as follows:
+Gain(D, S) = H(D) −
+s∑
+t=1
+p(Di)H(Di) (2)
+H(p1, p2, . . . , ps) =
+s∑
+i=1
+(
+pi log 1 pi
+)
+(3)
+3) Random Forest: Random forest [15] is a supervised ML
+model used for both classification and regression. It combines
+decisions from multiple decision trees. For classification, it
+uses a majority vote and for regression, gives the output as
+the average of outputs.
+ˆy = 1 N
+N∑
+i=1
+Ti(x), for regression (4)
+ˆy = mode{T1(x), T2(x), . . . , TN(x)}, for classification (5)
+4) Support Vector Machine (SVM): SVM [16] is a super-
+vised algorithm for classification and regression. It constructs
+a hyperplane to separate data points.
+Linear: min
+w,b
+1
+2∥w∥2 (6)
+yi(wT xi + b) ≥ 1, ∀i (7)
+Non-linear: f(x) = sign
+( N∑
+i=1
+αiyiK(xi, x) + b
+)
+(8)
+388
+Authorized licensed use limited to: Carnegie Mellon University Libraries. Downloaded on August 17,2025 at 20:30:53 UTC from IEEE Xplore.  Restrictions apply. 
+
+5) XGBoost / Extreme Gradient Boosting: XGBoost [17]
+is a supervised ML algorithm used for both classification and
+regression. It uses boosting - where sequential decision trees
+attempt to correct the errors of previous trees. The technique
+performs well with complex and large datasets, though it is
+computationally expensive.
+6) Na¨ıve Bayes: Na¨ıve Bayes [18] is a classification ML al-
+gorithm based on Bayes’ theorem. It calculates the probability
+of each class by assuming that other features are conditionally
+independent.
+Pr(c | X) = Pr(X | c) · Pr(c) Pr(X) (9)
+7) K-Nearest Neighbors (KNN): KNN [19] is a supervised
+learning algorithm used for classification and regression. It
+assigns label to the new data point based on the nearest
+neighbors based on euclidean distance.
+ˆy = mode{y(1), y(2), . . . , y(k)} (10)
+ˆy = 1 k
+k∑
+i=1
+y(i) (11)
+8) Neural Networks: Neural networks [20] are ML models,
+composed of layers of interconnected neurons. They learn
+patterns in the data to identify fraudulent transactions.
+III. EXPERIMENTAL RESULTS
+The results were performed in a jupyter environment, the
+details of which are given in our Github file. The findings of
+the experiments have been summarized below with metrics.
+Next, the XAI models along with their suitable explanations
+has also been presented.
+A. Metrics for Machine learning models
+Initially, we have implemented the eight ML models for the
+kaggle dataset. The eight ML models are - logistic regression,
+decision tree, random forest, xg-boost, support vector machine,
+na¨ıve bayes, K-nn and neural networks. For tree-based models
+like decision tree, random forest, and xg-boost, we incor-
+porated hyper parameter tuning with 3-fold cross-validation
+using GridSearchCV. The table below shows the test accuracy,
+precision, recall, and F1-score for all the eight models. We
+observe that K-nn and xg-boost have the highest accuracies
+in the table. As the dataset is highly imbalanced, metrics like
+ROC, precision, recall, and F1-Score are more appropriate for
+evaluation compared to the metric of test accuracy
+The metrics used in the evaluation are defined as follows:
+• Precision = True Positives True Positives+False Positives
+• Recall = True Positives True Positives+False Negatives
+• F1 = 2 · Precision·Recall Precision+Recall
+• Accuracy = True Positives+True Negatives Total Samples
+XGBoost gives the second highest accuracy and achieves
+100% precision, recall, and F1-Score for non-fraud cases,
+with 80% precision, 81% recall, and 80% F1-Score for fraud
+cases. As shown in the table, the SVM achieved 100%
+precision for fraud cases due to under-sampling. However,
+na¨ıve bayes shows lower precision and F1-score due to the
+dataset imbalance.
+B. Explainable AI Methods
+To further explain the models, we implemented SHAP and
+LIME as XAI techniques
+1) SHAP: SHAPely Additive Values (SHAP) [21] method
+is based on the cooperative game theory. It shows how features
+impact the prediction. The SHAP values are the ones that
+determine how effective and positively or negatively a feature’s
+prediction is on the ML model. Although the SHAP is model-
+agnostic, it is quite computationally expensive [22] due to
+its complex calculations, we can incorporate both global and
+local explainability. We have incorporated SHAP for neural
+networks, xg-boost, random forest, decision trees, and logistic
+regression. As xg-boost, random forest, and decision tree are
+tree-based models, we can use tree-SHAP which is not com-
+putationally expensive even for bigger datasets. For logistic
+regression, SHAP worked well because of its linear structure
+and for neural networks we used deep-SHAP, though it was
+computationally expensive we have obtained results for them.
+SHAP was not suitable for naive bayes as this method assumes
+that all features are independent. For SVM and KNN due to the
+larger dataset, it became extremely computationally expensive
+to implement SHAP.
+Fig. 1. Global SHAP of Neural networks, Logistic regression, and XGBoost
+respectively - showing feature importance in the model
+2) LIME: Local Interpretable Model-agnostic Explanations
+(LIME) [23] is a well-known technique used in XAI. It makes
+predictions using the black box model and changes them into a
+simpler and interpretable model. LIME is model agnostic ,i.e.,
+it doesn’t depend on what kind of machine learning model it
+is used on, and it focuses on local interpretability rather than
+global, it takes one instance and explains the significance of
+each feature on the model.
+389
+Authorized licensed use limited to: Carnegie Mellon University Libraries. Downloaded on August 17,2025 at 20:30:53 UTC from IEEE Xplore.  Restrictions apply. 
+
+TABLE I
+PERFORMANCE OF VARIOUS MODELS
+Model Test Accuracy (%) Classes Precision (%) Recall (%) F1-Score (%)
+Logistic Regression 92.567 Non-Fraud 90 96 93 Fraud 96 89 92
+Decision Tree 99.912 Non-Fraud 100 100 100 Fraud 72 78 75
+Random Forest 99.916 Non-Fraud 100 100 100 Fraud 87 59 71
+XGBoost 99.934 Non-Fraud 100 100 100 Fraud 80 81 80
+Support Vector Machine 94.808 Non-Fraud 92 100 96 Fraud 100 84 91
+Na¨ıve Bayes 97.732 Non-Fraud 100 98 99 Fraud 6 87 12
+KNN 99.94 Non-Fraud 100 100 100 Fraud 83 80 81
+Neural Networks 99.91 Non-Fraud 100 100 100 Fraud 64 79 71
+Fig. 2. Local SHAP of Neural networks, Logistic regression, and XGBoost
+respectively - explaining a particular instance’s feature strength
+For each instance, LIME perturbs the value of each feature
+slightly and using the black box model, a prediction for the
+outcome of the perturbed data is made. LIME then weighs
+them by giving higher weights for perturbations closer to the
+original values and it calculates the influence of each feature.
+LIME is user-friendly by arranging the features in order of
+relevance which makes it easy to understand. LIME can be
+used for not only tabular data but also for text and pictures.
+We have implemented LIME for logistic regression, random
+forest, decision tree, XGBoost, SVM, na¨ıve bayes, KNN,
+and neural networks. This model shows how much each
+feature contributes to the fraud/not fraud prediction. Here each
+instance has different features that are more involved, it is
+given in the order of most relevant to least relevant from top
+to bottom.
+For example, in Figure 3 the machine learning model
+predicted the fraud to be 37% and not fraud to be 63%, LIME
+explains by showing how much each feature is contributing.
+In this case, V12 affects the most followed by V14 and V4
+whereas V26 and V14 affect the least. Also, the left column
+shows the features that contribute for not fraud like V8, V28,
+and the right side shows the features that contribute to fraud
+like V12, V14.
+C. Types of Explainability
+1) Global explainability: Global explainability explains the
+overall model behavior across the whole dataset. It provides in-
+Fig. 3. Explanation of LIME for KNN, Neural Networks, and Logistic
+Regression respectively on a particular instance with prediction probabilities
+Fig. 4. Explanation of LIME for Random Forest and Decision tree on a
+particular instance with prediction probabilities
+390
+Authorized licensed use limited to: Carnegie Mellon University Libraries. Downloaded on August 17,2025 at 20:30:53 UTC from IEEE Xplore.  Restrictions apply. 
+
+sights into how different features impact the model prediction
+on average. For global explainability, we generate the SHAP
+summary plot. The y-axis gives the feature names and the x-
+axis gives the SHAP values. V14, V12, and V4 are some of the
+most impact features whereas, amount, V6, and V22 are some
+of the least impact features on model predictions. In the plot,
+we can see that V14 has positive SHAP values for low feature
+values and negative SHAP values for high feature values.
+It means that V14 influences the prediction positively for
+lower feature values and negatively for higher feature values.
+The plot is presented in decreasing order of importance of
+features. For generating a SHAP summary plot, the XAI model
+calculates the SHAP values of each feature across the whole
+dataset - which is very highly computationally expensive as we
+have a very large dataset. We have implemented global SHAP
+for xg-boost, decision tree, random forest, logistic regression,
+and neural networks.
+2) Local Explainability: Local explainability is used for
+explaining a particular instance. It explains how the individual
+features effect the particular instance prediction. It’s quite
+different from global explainability, which explains how the
+features impact the overall model broadly. For providing local
+explainability, we generate SHAP force plots. For example, we
+have generated the force plot for instance 7. The plot shows
+the features indicated by red and blue bars, which represent
+positive and negative contributions, respectively. The width of
+the bars indicates the magnitude of the SHAP values. In the
+plot, we can see that the overall prediction value is 13.60,
+which we can obtain from adding the SHAP value of each
+feature and the base value indicated in the plot. We have
+implemented the local explainability plots for neural networks,
+logistic regression, and xg-boost.
+D. Box Plots and Density Analysis
+To compare the explainability between the two XAI meth-
+ods SHAP and LIME we conducted box plot analysis and
+density analysis for both xg-boost and logistic regression, the
+two models that had the best implementations for the ex-
+plainability techniques. Other models like decision tree, SVM,
+naive bayes, KNN, neural networks couldn’t give proper box
+plots due to the problems with SHAP. Random forest couldn’t
+give box plot because of problem with LIME. Given our highly
+imbalanced and big dataset, we have taken only 100-instance
+test sample for SHAP and LIME value calculations to maintain
+computational efficiency.
+In the box plot, the x-axis categorizes the explainability
+techniques SHAP and LIME, while the y-axis represents the
+explainability score. Each box illustrates the inter-quartile
+range (IQR) for the middle 50 percent of scores for each
+method. We have taken the same model for both XAI methods
+to compare the SHAP and LIME.
+The density analysis plot further analyses the distribution
+of explainability scores. The x-axis gives the explainability
+scores and the y-axis shows density and allows us to compare
+how SHAP and LIME distribute across the test sample.
+Fig. 5. Box plots for Logistic regression and XG Boost respectively
+Fig. 6. Density analysis of Logistic regression and XGBoost respectively
+IV. LIMITATIONS AND FUTURE DIRECTIONS
+The dataset we have worked with is a highly imbalanced
+dataset. Even though the dataset is balanced using oversam-
+pling or under-sampling technique, we still faced issues with
+SHAP because of incompatibility with few models. We plan
+to work on a real-world dataset such as [24], [25] that includes
+the more complex aspects of real-world financial transactions.
+We aim to further analyze the models’ ability to predict
+fraudulent transactions in a realistic setting accurately. We plan
+to extend our work to implement more model-agnostic as well
+as model-specific XAI methods.
+V. CONCLUSION
+This paper has compared the eight machine learning models
+in a similar environment with metrics such as accuracy, pre-
+cision, recall, and F1-score. KNN model achieves the highest
+accuracy. With XAI techniques, we found that V14 and V12
+features are more influential in making the decision. The
+global SHAP values for each feature suggested how influential
+they were for the decision. Also, with the local explainability,
+we were satisfactorily able to explain why a certain instance
+was predicted as fraud or non-fraud along with the prediction
+probabilities. Overall, the paper offers comparison of eight
+machine learning models on a similar platform and explains
+why the decision is taken based on global as well as local
+explainability. This offers a comparison of machine learning
+models on a similar environment for model selection. Finding
+out the most effective feature helps for feature selection and
+the use of XAI for instance clarifies the classification, making
+the systems more transparent and interpretable.
+391
+Authorized licensed use limited to: Carnegie Mellon University Libraries. Downloaded on August 17,2025 at 20:30:53 UTC from IEEE Xplore.  Restrictions apply. 
+
+REFERENCES
+[1] K. Chaudhary, J. Yadav, and B. Mallick, ”A review of fraud detection
+techniques: Credit card,” *Int. J. Comput. Appl.*, vol. 45, no. 1, pp.
+39–44, 2012.
+[2] S. B. E. Raj and A. A. Portia, ”Analysis on credit card fraud detection
+methods,” in *Proc. Int. Conf. Comput., Commun. Electr. Technol.
+(ICCCET)*, 2011, pp. 152–156.
+[3] J. O. Awoyemi, A. O. Adetunmbi, and S. A. Oluwadare, ”Credit
+card fraud detection using machine learning techniques: A comparative
+analysis,” in *Proc. Int. Conf. Comput. Netw. Inform. (ICCNI)*, 2017,
+pp. 1–5.
+[4] M. R. Hasan, M. S. Gazi, and N. Gurung, ”Explainable AI in Credit
+Card Fraud Detection: Interpretable Models and Transparent Decision-
+making for Enhanced Trust and Compliance in the USA,” *J. Comput.
+Sci. Technol. Stud.*, vol. 6, no. 2, pp. 1–12, 2024.
+[5] A. Holzinger et al., ”Explainable AI methods-a brief overview,” in
+*Proc. Int. Workshop Extending Explainable AI Beyond Deep Models
+Classifiers*, Cham: Springer, 2022, pp. 1–14.
+[6] Y. Ji, ”Explainable AI methods for credit card fraud detection: Evalua-
+tion of LIME and SHAP through a User Study,” 2021.
+[7] M. R. Hasan, M. S. Gazi, and N. Gurung, ”Explainable AI in Credit
+Card Fraud Detection: Interpretable Models and Transparent Decision-
+making for Enhanced Trust and Compliance in the USA,” *J. Comput.
+Sci. Technol. Stud.*, vol. 6, no. 2, pp. 1–12, 2024.
+[8] D. Vijayanand and G. S. Smrithy, ”Explainable AI-enhanced ensemble
+learning for financial fraud detection in mobile money transactions,”
+*Intell. Decis. Technol.*, 2024.
+[9] C. Kotrachai et al., ”Explainable AI supported Evaluation and Compar-
+ison on Credit Card Fraud Detection Models,” in *Proc. 7th Int. Conf.
+Inf. Technol. (InCIT)*, 2023, pp. 1–6.
+[10] ”Credit card fraud detection dataset,” Kaggle.
+Accessed: Jan. 10, 2025. [Online]. Available:
+https://www.kaggle.com/search?q=credit+card+fraud+detection+dataset.
+[11] R. Mohammed, J. Rawashdeh, and M. Abdullah, ”Machine learning
+with oversampling and undersampling techniques: overview study and
+experimental results,” in *Proc. 11th Int. Conf. Inf. Commun. Syst.
+(ICICS)*, 2020, pp. 1–7.
+[12] A. Fern´andez et al., ”SMOTE for learning from imbalanced data:
+progress and challenges, marking the 15-year anniversary,” *J. Artif.
+Intell. Res.*, vol. 61, pp. 863–905, 2018.
+[13] M. P. LaValley, ”Logistic regression,” *Circulation*, vol. 117, no. 18,
+pp. 2395–2399, 2008.
+[14] Y. Y. Song and L. U. Ying, ”Decision tree methods: applications for
+classification and prediction,” *Shanghai Arch. Psychiatry*, vol. 27, no.
+2, pp. 130–134, 2015.
+[15] L. Breiman, ”Random forests,” *Mach. Learn.*, vol. 45, pp. 5–32, 2001.
+[16] M. A. Hearst et al., ”Support vector machines,” *IEEE Intell. Syst.
+Appl.*, vol. 13, no. 4, pp. 18–28, 1998.
+[17] T. Chen and C. Guestrin, ”Xgboost: A scalable tree boosting system,”
+in *Proc. 22nd ACM SIGKDD Int. Conf. Knowl. Discov. Data Min.*,
+2016, pp. 785–794.
+[18] I. Rish, ”An empirical study of the naive Bayes classifier,” in *Proc.
+IJCAI Workshop Empirical Methods Artif. Intell.*, vol. 3, no. 22, 2001,
+pp. 41–46.
+[19] G. Guo et al., ”KNN model-based approach in classification,” in *Proc.
+OTM Confederated Int. Conf. CoopIS, DOA, ODBASE 2003*, Berlin:
+Springer, 2003, pp. 986–996.
+[20] K. O’Shea, ”An introduction to convolutional neural networks,” *arXiv
+preprint*, arXiv:1511.08458, 2015.
+[21] Y. Nohara et al., ”Explanation of machine learning models using
+improved Shapley additive explanation,” in *Proc. 10th ACM Int. Conf.
+Bioinformatics, Comput. Biol. Health Inform.*, 2019, pp. 1–6.
+[22] I. U. Ekanayake, D. P. P. Meddage, and U. Rathnayake, ”A novel
+approach to explain the black-box nature of machine learning in
+compressive strength predictions of concrete using Shapley additive
+explanations (SHAP),” *Case Stud. Constr. Mater.*, vol. 16, pp. e01059,
+2022.
+[23] T. Y. Wu and Y. T. Wang, ”Locally interpretable one-class anomaly
+detection for credit card fraud detection,” in *Proc. Int. Conf. Technol.
+Appl. Artif. Intell. (TAAI)*, 2021, pp. 1–5.
+[24] ”Bank account fraud dataset - NeurIPS 2022,” Kag-
+gle. Accessed: Jan. 10, 2025. [Online]. Available:
+https://www.kaggle.com/datasets/sgpjesus/bank-account-fraud-dataset-
+neurips-2022.
+[25] ”IEEE fraud detection dataset,” Kaggle. Accessed: Jan. 10,
+2025. [Online]. Available: https://www.kaggle.com/c/ieee-fraud-
+detection/overview.
+392
+Authorized licensed use limited to: Carnegie Mellon University Libraries. Downloaded on August 17,2025 at 20:30:53 UTC from IEEE Xplore.  Restrictions apply.
+
+Mahalaxmi Naidu Koribilli
++91 8464071579 | mahalaxminaidukoribilli8@gmail.com
+LinkedIn | GitHub
+Professional Summary
+Aspiring Full Stack Developer pursuing B.Tech in Computer Science and Engineering (Data Science). Proficient in Python,
+React, HTML, CSS, JavaScript, SQL, and Flask. Skilled in developing web applications, building REST APIs, and managing
+databases. Interested in creating user-friendly and efficient web applications.
+Education
+Raghu Engineering College CGPA: 9.3
+B.Tech – Computer Science and Engineering (Data Science) 2027
+Sri Chaitanya Junior College CGPA: 9.6
+Intermediate – BIEAP 2023
+JPZP High School CGPA: 9.6
+Secondary School Certificate (SSC) 2021
+Internship Experience
+Thiranex – Data Science Intern (Remote) May 2026 – June 2026
+• Cleaned and visualized 50,000+ records using Pandas and Matplotlib, resolving 95% of missing values and creating 5+
+dashboards.
+• Developed Linear Regression, Decision Tree, and Random Forest models, achieving 89% accuracy and reducing prediction
+error by 18%.
+• Conducted EDA on Finance, Healthcare, and Retail datasets, identifying 10+ correlations and preparing analytical
+reports.
+Projects
+SmartHire – Full Stack Placement Management Platform
+React, Python Flask, Oracle, SQL, JavaScript
+• Developed a placement platform for students, recruiters, and administrators to manage profiles, job postings, applications,
+and interview statuses.
+• Built Flask REST APIs for authentication, student profiles, recruiter management, job postings, and application
+workflows.
+• Designed normalized Oracle tables with primary/foreign keys for application tracking, eligibility filtering, shortlisting,
+and placement analytics.
+• Implemented JavaScript validation, dynamic filtering, asynchronous API requests, and dashboard updates.
+CNN-Based Face Recognition and Attendance System
+Python, Flask, CNN, TensorFlow, OpenCV, HTML, CSS, JavaScript
+• Developed a CNN-based system to recognize registered individuals through real-time webcam images and automate
+attendance.
+• Built a Flask backend for image processing, CNN prediction, and attendance management using OpenCV and Tensor-
+Flow/Keras.
+• Created a frontend using HTML, CSS, and JavaScript to display recognition results and attendance information.
+AI Digital Twin – Online/Offline Hybrid Assistant
+Python, Flask, LLM Integration, RAG, ChromaDB, HTML, CSS, JavaScript
+• Built an AI digital twin that answers queries and mimics a user’s knowledge and style, running in online, offline, and
+hybrid modes.
+• Implemented a hybrid mode that uses cloud LLMs when connected and automatically falls back to a local model and
+local vector store when offline.
+• Used RAG with ChromaDB to retrieve personal data and context, with a Flask backend serving the web interface.
+Technical Skills
+Programming: Python, Java, SQL, JavaScript, HTML, CSS
+Frontend/Backend: React, Flask, REST APIs
+Machine Learning: Logistic Regression, Random Forest, Decision Trees, Scikit-learn, Statistical Analysis
+Deep Learning/NLP: TensorFlow, PyTorch, Neural Networks, Transformers, Tokenization, Embeddings
+AI/LLM: RAG, LLM Integration, Vector Databases, ChromaDB
+Libraries/Tools: Pandas, NumPy, Matplotlib, Oracle.
+Coding Platforms: LeetCode – 260+ problems solved; CodeChef – 360+ problems solved
+Certifications
+• Cloud Computing – NPTEL, IIT Madras (Gold, 90%) October 2026
+• Data Analysis Using Python – IBM Skills Network July 2025
+• Python for Data Science – Infosys Springboard July 2025
+• The Joy of Computing using Python – NPTEL, IIT Madras (Elite, 64%) Jan–Apr 2025
+
+Mahalaxmi Naidu Koribilli
++91 8464071579 | mahalaxminaidukoribilli8@gmail.com
+LinkedIn | GitHub
+Professional Summary
+Aspiring Full Stack Developer pursuing B.Tech in Computer Science and Engineering (Data Science). Proficient in Python,
+React, HTML, CSS, JavaScript, SQL, and Flask. Skilled in developing web applications, building REST APIs, and managing
+databases. Interested in creating user-friendly and efficient web applications.
+Education
+Raghu Engineering College CGPA: 9.3
+B.Tech – Computer Science and Engineering (Data Science) 2027
+Sri Chaitanya Junior College CGPA: 9.6
+Intermediate – BIEAP 2023
+JPZP High School CGPA: 9.6
+Secondary School Certificate (SSC) 2021
+Internship Experience
+Thiranex – Data Science Intern (Remote) May 2026 – June 2026
+• Cleaned and visualized 50,000+ records using Pandas and Matplotlib, resolving 95% of missing values and creating 5+
+dashboards.
+• Developed Linear Regression, Decision Tree, and Random Forest models, achieving 89% accuracy and reducing prediction
+error by 18%.
+• Conducted EDA on Finance, Healthcare, and Retail datasets, identifying 10+ correlations and preparing analytical
+reports.
+Projects
+SmartHire – Full Stack Placement Management Platform
+React, Python Flask, Oracle, SQL, JavaScript
+• Developed a placement platform for students, recruiters, and administrators to manage profiles, job postings, applications,
+and interview statuses.
+• Built Flask REST APIs for authentication, student profiles, recruiter management, job postings, and application
+workflows.
+• Designed normalized Oracle tables with primary/foreign keys for application tracking, eligibility filtering, shortlisting,
+and placement analytics.
+• Implemented JavaScript validation, dynamic filtering, asynchronous API requests, and dashboard updates.
+CNN-Based Face Recognition and Attendance System
+Python, Flask, CNN, TensorFlow, OpenCV, HTML, CSS, JavaScript
+• Developed a CNN-based system to recognize registered individuals through real-time webcam images and automate
+attendance.
+• Built a Flask backend for image processing, CNN prediction, and attendance management using OpenCV and Tensor-
+Flow/Keras.
+• Created a frontend using HTML, CSS, and JavaScript to display recognition results and attendance information.
+AI Digital Twin – Online/Offline Hybrid Assistant
+Python, Flask, LLM Integration, RAG, ChromaDB, HTML, CSS, JavaScript
+• Built an AI digital twin that answers queries and mimics a user’s knowledge and style, running in online, offline, and
+hybrid modes.
+• Implemented a hybrid mode that uses cloud LLMs when connected and automatically falls back to a local model and
+local vector store when offline.
+• Used RAG with ChromaDB to retrieve personal data and context, with a Flask backend serving the web interface.
+Technical Skills
+Programming: Python, Java, SQL, JavaScript, HTML, CSS
+Frontend/Backend: React, Flask, REST APIs
+Machine Learning: Logistic Regression, Random Forest, Decision Trees, Scikit-learn, Statistical Analysis
+Deep Learning/NLP: TensorFlow, PyTorch, Neural Networks, Transformers, Tokenization, Embeddings
+AI/LLM: RAG, LLM Integration, Vector Databases, ChromaDB
+Libraries/Tools: Pandas, NumPy, Matplotlib, Oracle.
+Coding Platforms: LeetCode – 260+ problems solved; CodeChef – 360+ problems solved
+Certifications
+• Cloud Computing – NPTEL, IIT Madras (Gold, 90%) October 2026
+• Data Analysis Using Python – IBM Skills Network July 2025
+• Python for Data Science – Infosys Springboard July 2025
+• The Joy of Computing using Python – NPTEL, IIT Madras (Elite, 64%) Jan–Apr 2025
+

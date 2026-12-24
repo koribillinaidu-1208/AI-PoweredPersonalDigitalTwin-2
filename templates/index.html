@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Twin | AI Digital Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <aside>
+    <div class="brand">
+      <span class="orbs" aria-hidden="true"></span>
+      <h1>PersonaX</h1>
+    </div>
+
+    <h2>Answer mode</h2>
+    <div id="modes">
+      <button type="button" data-mode="online">
+        <b>Online</b>
+        <span>Documents and cloud AI</span>
+      </button>
+      <button type="button" data-mode="offline">
+        <b>Offline</b>
+        <span>Private, documents only</span>
+      </button>
+      <button type="button" data-mode="hybrid" class="active">
+        <b>Hybrid</b>
+        <span>Documents first, then cloud</span>
+      </button>
+    </div>
+
+    <label class="upload">
+      <b>Upload a document</b>
+      <span>PDF, TXT or MD, up to 20 MB</span>
+      <input id="file" type="file" accept=".txt,.md,.pdf">
+    </label>
+
+    <p class="stack">Flask, ChromaDB, Ollama and Groq</p>
+  </aside>
+
+  <section >
+    <main id="chat" aria-live="polite">
+      <div class="hero">
+        <span class="orbs big" aria-hidden="true"></span>
+        <h2>Ask your PersonaX(Multi mode Ai)</h2>
+        <p>Upload your notes, choose a mode and start a conversation.</p>
+      </div>
+    </main>
+
+    <form id="ask">
+      <input id="question" placeholder="Ask anything about your documents" aria-label="Question" autocomplete="off" required>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
