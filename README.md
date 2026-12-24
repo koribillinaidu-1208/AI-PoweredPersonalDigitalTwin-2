@@ -16,3 +16,4 @@ After that, offline mode works without internet.
 - Hybrid: checks your documents first; if not found, asks the cloud model.
 
 Upload .txt, .md or .pdf files with the Upload button. Edit `data/profile.txt` to set the twin's style.
+<img width="1905" height="912" alt="image" src="https://github.com/user-attachments/assets/504d02d5-c491-4c9d-82dd-b4c68ee2f044" />
